@@ -7,63 +7,56 @@
 <meta name="description" content="We are making a game about 17th-century sailing ships. It is 70% done and will be out by the end of 2027. The whole game at once, with no early access and no demo.">
 <meta property="og:title" content="Storm 1655">
 <meta property="og:description" content="We are making a game about 17th-century sailing ships. It is 70% done and will be out by the end of 2027. The whole game at once, with no early access and no demo.">
-<meta property="og:image" content="img/share.jpg">
+<meta property="og:image" content="https://storm-of-history.pages.dev/img/share.jpg">
 <style>
 @font-face{font-family:Fell;src:url(IMFeDPsc28P.ttf);font-display:swap}
-:root{--ink:#0d1a20;--deep:#13262e;--foam:#e9efec;--dim:#a9bbbb;--sun:#f3b66b}
 *{box-sizing:border-box}
-body{margin:0;background:var(--ink);color:var(--foam);font:18px/1.6 Georgia,"Times New Roman",serif}
-img{display:block;width:100%}
-a{color:var(--sun)}
-a:focus-visible,select:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
-.hero{min-height:min(92vh,900px);display:flex;flex-direction:column;justify-content:space-between;padding:24px 6vw 7vh;
- background:linear-gradient(#0d1a2055,#0d1a2000 35%,#0d1a20 100%),url(img/hero.jpg) 50% 40%/cover}
-.lang{align-self:flex-end;background:#0d1a20aa;color:var(--foam);border:1px solid #e9efec66;padding:8px 14px;font:inherit;font-size:16px;cursor:pointer}
-h1{font:400 clamp(64px,13vw,190px)/.9 Fell,Georgia,serif;margin:0;text-shadow:0 3px 30px #0d1a2099}
-.hero p{font-size:clamp(20px,2.2vw,28px);max-width:32ch;margin:22px 0 0}
-.row{display:grid;grid-template-columns:1.9fr 1fr;align-items:center;background:var(--deep)}
-.row:nth-of-type(even){grid-template-columns:1fr 1.9fr;background:var(--ink)}
-.row:nth-of-type(even) img{order:2}
-.row img{height:100%;min-height:380px;object-fit:cover}
-.row div{padding:40px clamp(24px,4vw,64px)}
-h2{font-weight:400;font-size:clamp(28px,3vw,42px);line-height:1.15;margin:0 0 14px}
-.row p{margin:0;color:var(--dim);max-width:38ch}
-footer{padding:90px 6vw 70px;max-width:820px}
-footer p+h2{margin-top:40px}footer p{color:var(--dim)}
-#links{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:21px}
-.lang option{background:#0d1a20}
-:lang(zh),:lang(ja),:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
-:lang(zh),:lang(ja){word-break:normal}
-@media(max-width:760px){.hero{min-height:min(80vh,620px);background-position:0 0,48% 50%}.row,.row:nth-of-type(even){grid-template-columns:1fr}.row:nth-of-type(even) img{order:0}.row img{min-height:0}}
+body{margin:0;background:#d3dad9;color:#10191b;font:19px/1.5 "Palatino Linotype",Palatino,"Book Antiqua",serif}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:2px solid #10191b;outline-offset:3px}
+.top{height:clamp(240px,32.3vw,720px);object-fit:cover}
+.page{max-width:1500px;margin:0 auto;padding:0 3vw}
+h1{font:400 clamp(58px,15.5vw,236px)/1 Fell,Georgia,serif;margin:.12em 0 .1em -.03em;white-space:nowrap}
+.intro{display:grid;grid-template-columns:7fr 4fr;gap:24px 7vw;align-items:start;margin-bottom:64px}
+.intro p{margin:0;font-size:clamp(21px,2vw,29px);line-height:1.38}
+.lang{font-size:16px;line-height:1.75}
+.lang a{margin-right:14px;white-space:nowrap}
+.lang a[aria-current]{text-decoration:none;font-weight:bold}
+figure{margin:0 0 52px}
+figcaption{padding-top:10px;max-width:62ch}
+.pair{display:grid;grid-template-columns:5fr 8fr;gap:3vw;align-items:end}
+.pair figure:first-child img{aspect-ratio:1/1;object-fit:cover;object-position:62% 50%}
+.notes{border-top:1px solid #10191b;padding:22px 0 70px;columns:2;column-gap:7vw}
+.notes p{margin:0 0 18px;break-inside:avoid}
+b:not(:lang(zh)):not(:lang(ja)):after{content:"."}
+b:after{content:"。"}
+#links{display:flex;flex-wrap:wrap;gap:8px 24px}
+:lang(ko){word-break:keep-all}
+@media(max-width:760px){body{font-size:18px}.page{padding:0 18px}.top{object-position:48% 50%}.intro,.pair{grid-template-columns:1fr}.intro{margin-bottom:40px}.pair{gap:0}figure{margin-bottom:36px}.notes{columns:1}}
 </style>
 </head>
 <body>
-<header class="hero">
-<select class="lang" aria-label="Language"></select>
-<div><h1>Storm<br>1655</h1>
-<p><span data-t="lead">We are making a game about 17th-century sailing ships. It is 70% done and will be out by the end of 2027. The whole game at once, with no early access and no demo.</span></p></div>
-</header>
-<main>
-<section class="row"><img src="img/storm.jpg" alt="Storm at sea"><div>
-<h2><span data-t="h1">Weather</span></h2>
-<p><span data-t="p1">Some days are dead calm, some bring a hurricane. If lightning strikes far away, you hear the thunder a few seconds later.</span></p></div></section>
-<section class="row"><img src="img/ship.jpg" alt="Ship under sail" loading="lazy"><div>
-<h2><span data-t="h2">The ship</span></h2>
-<p><span data-t="p2">There are no bars or numbers on the screen. If something happens on board, the crew will tell you.</span></p></div></section>
-<section class="row"><img src="img/palms.jpg" alt="Palms on the shore" loading="lazy"><div>
-<h2><span data-t="h3">The shore</span></h2>
-<p><span data-t="p3">You can leave the ship and walk around. There are beaches, cliffs, forest and small rivers with rapids.</span></p></div></section>
-</main>
-<img src="img/shore.jpg" alt="Island seen from the sea" loading="lazy">
-<footer>
-<h2><span data-t="h5">What is ready</span></h2>
-<p><span data-t="p5">The technical side and the graphics are done. Now we are working on animation, the script and staging the scenes.</span></p>
-<h2><span data-t="h6">What it will run on</span></h2>
-<p><span data-t="p6">We are trying to make the game run on all kinds of computers, starting with a GTX 1080.</span></p>
-<h2><span data-t="h4">About us</span></h2>
-<p><span data-t="p4">There are only a few of us, and we make the game ourselves. Every picture on this site was taken in the game. We are keeping quiet about the story for now and will tell you more closer to release.</span></p>
+<img class="top" src="img/hero.jpg" alt="Lugger under sail">
+<div class="page">
+<h1>Storm 1655</h1>
+<div class="intro"><p><span data-t="lead">We are making a game about 17th-century sailing ships. It is 70% done and will be out by the end of 2027. The whole game at once, with no early access and no demo.</span></p><nav class="lang" aria-label="Language"></nav></div>
+<figure><img src="img/storm.jpg" alt="Storm at sea" loading="lazy">
+<figcaption><b data-t="h1">Weather</b> <span data-t="p1">Some days are dead calm, some bring a hurricane. If lightning strikes far away, you hear the thunder a few seconds later.</span></figcaption></figure>
+<div class="pair">
+<figure><img src="img/ship.jpg" alt="Ship under sail" loading="lazy">
+<figcaption><b data-t="h2">The ship</b> <span data-t="p2">There are no bars or numbers on the screen. If something happens on board, the crew will tell you.</span></figcaption></figure>
+<figure><img src="img/palms.jpg" alt="Palms on the shore" loading="lazy">
+<figcaption><b data-t="h3">The shore</b> <span data-t="p3">You can leave the ship and walk around. There are beaches, cliffs, forest and small rivers with rapids.</span></figcaption></figure>
+</div>
+<figure><img src="img/shore.jpg" alt="Island seen from the sea" loading="lazy"></figure>
+<div class="notes">
+<p><b data-t="h5">What is ready</b> <span data-t="p5">The technical side and the graphics are done. Now we are working on animation, the script and staging the scenes.</span></p>
+<p><b data-t="h6">What it will run on</b> <span data-t="p6">We are trying to make the game run on all kinds of computers, starting with a GTX 1080.</span></p>
+<p><b data-t="h4">About us</b> <span data-t="p4">There are only a few of us, and we make the game ourselves. Every picture on this site was taken in the game. We are keeping quiet about the story for now and will tell you more closer to release.</span></p>
 <nav id="links"></nav>
-</footer>
+</div>
+</div>
 <script>
 // Впишите адреса в кавычки. Пустые на сайте не показываются.
 const LINKS={
@@ -91,15 +84,15 @@ const T={
 "it":["Italiano", "Stiamo facendo un gioco sui velieri del XVII secolo. È pronto al 70% e uscirà entro la fine del 2027. Subito completo, senza accesso anticipato e senza demo.", "Il tempo", "A volte c’è bonaccia, a volte un uragano. Se il fulmine cade lontano, il tuono si sente qualche secondo dopo.", "La nave", "Sullo schermo non ci sono barre né numeri. Se a bordo succede qualcosa, te lo dice l’equipaggio.", "La costa", "Si può scendere dalla nave e girare a piedi. Ci sono spiagge, scogliere, bosco e piccoli fiumi con le rapide.", "Che cosa è pronto", "La parte tecnica e la grafica sono pronte. Ora lavoriamo alle animazioni, alla sceneggiatura e alla messa in scena.", "Su cosa girerà", "Cerchiamo di far girare il gioco su computer molto diversi, a partire da una GTX 1080.", "Chi siamo", "Siamo in pochi e facciamo il gioco da soli. Tutte le immagini del sito sono prese direttamente dal gioco. Della storia per ora non parliamo, racconteremo di più verso l’uscita."]
 };
 const pick=document.querySelector('.lang');
-for(const k in T) pick.add(new Option(T[k][0],k));
-const find=c=>c&&Object.keys(T).find(k=>k.split('-')[0]==c.toLowerCase().split('-')[0]);
+for(const k in T){const a=document.createElement('a');a.href='?lang='+k;a.lang=k;a.textContent=T[k][0];a.onclick=e=>{e.preventDefault();show(k);history.replaceState(null,'','?lang='+k)};pick.append(a,' ')}
+const find=c=>c&&Object.keys(T).find(k=>k.split('-')[0]===c.toLowerCase().split('-')[0]);
 function show(k){
- document.documentElement.lang=pick.value=k;
- KEYS.forEach((n,i)=>document.querySelector(`[data-t=${n}]`).textContent=T[k][i+1]);
+ document.documentElement.lang=k;
+ KEYS.forEach((n,i)=>document.querySelectorAll(`[data-t=${n}]`).forEach(e=>e.textContent=T[k][i+1]));
  document.querySelector('meta[name=description]').content=T[k][1];
+ for(const a of pick.children) a.lang===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');
 }
 show(find(new URLSearchParams(location.search).get('lang'))||navigator.languages.map(find).find(Boolean)||'en');
-pick.onchange=()=>{show(pick.value);history.replaceState(null,'','?lang='+pick.value)};
 </script>
 </body>
 </html>

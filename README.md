@@ -2,7 +2,7 @@
 
 ![Storm 1655](img/ship.jpg)
 
-**https://storm1655.github.io/Storm1655/**
+**https://storm-of-history.pages.dev/**
 
 ## English
 
