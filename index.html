@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storm 1655</title>
+<meta name="description" content="We are making a game about 17th-century sailing ships. It is 70% done and will be out by the end of 2027. The whole game at once, with no early access and no demo.">
+<meta property="og:title" content="Storm 1655">
+<meta property="og:description" content="We are making a game about 17th-century sailing ships. It is 70% done and will be out by the end of 2027. The whole game at once, with no early access and no demo.">
+<meta property="og:image" content="img/share.jpg">
+<style>
+@font-face{font-family:Fell;src:url(IMFeDPsc28P.ttf);font-display:swap}
+:root{--ink:#0d1a20;--deep:#13262e;--foam:#e9efec;--dim:#a9bbbb;--sun:#f3b66b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--foam);font:18px/1.6 Georgia,"Times New Roman",serif}
+img{display:block;width:100%}
+a{color:var(--sun)}
+a:focus-visible,select:focus-visible{outline:2px solid var(--sun);outline-offset:3px}
+.hero{min-height:min(92vh,900px);display:flex;flex-direction:column;justify-content:space-between;padding:24px 6vw 7vh;
+ background:linear-gradient(#0d1a2055,#0d1a2000 35%,#0d1a20 100%),url(img/hero.jpg) 50% 40%/cover}
+.lang{align-self:flex-end;background:#0d1a20aa;color:var(--foam);border:1px solid #e9efec66;padding:8px 14px;font:inherit;font-size:16px;cursor:pointer}
+h1{font:400 clamp(64px,13vw,190px)/.9 Fell,Georgia,serif;margin:0;text-shadow:0 3px 30px #0d1a2099}
+.hero p{font-size:clamp(20px,2.2vw,28px);max-width:32ch;margin:22px 0 0}
+.row{display:grid;grid-template-columns:1.9fr 1fr;align-items:center;background:var(--deep)}
+.row:nth-of-type(even){grid-template-columns:1fr 1.9fr;background:var(--ink)}
+.row:nth-of-type(even) img{order:2}
+.row img{height:100%;min-height:380px;object-fit:cover}
+.row div{padding:40px clamp(24px,4vw,64px)}
+h2{font-weight:400;font-size:clamp(28px,3vw,42px);line-height:1.15;margin:0 0 14px}
+.row p{margin:0;color:var(--dim);max-width:38ch}
+footer{padding:90px 6vw 70px;max-width:820px}
+footer p+h2{margin-top:40px}footer p{color:var(--dim)}
+#links{display:flex;flex-wrap:wrap;gap:12px 28px;font-size:21px}
+.lang option{background:#0d1a20}
+:lang(zh),:lang(ja),:lang(ko){word-break:keep-all;overflow-wrap:anywhere}
+:lang(zh),:lang(ja){word-break:normal}
+@media(max-width:760px){.hero{min-height:min(80vh,620px);background-position:0 0,48% 50%}.row,.row:nth-of-type(even){grid-template-columns:1fr}.row:nth-of-type(even) img{order:0}.row img{min-height:0}}
+</style>
+</head>
+<body>
+<header class="hero">
+<select class="lang" aria-label="Language"></select>
+<div><h1>Storm<br>1655</h1>
+<p><span data-t="lead">We are making a game about 17th-century sailing ships. It is 70% done and will be out by the end of 2027. The whole game at once, with no early access and no demo.</span></p></div>
+</header>
+<main>
+<section class="row"><img src="img/storm.jpg" alt="Storm at sea"><div>
+<h2><span data-t="h1">Weather</span></h2>
+<p><span data-t="p1">Some days are dead calm, some bring a hurricane. If lightning strikes far away, you hear the thunder a few seconds later.</span></p></div></section>
+<section class="row"><img src="img/ship.jpg" alt="Ship under sail" loading="lazy"><div>
+<h2><span data-t="h2">The ship</span></h2>
+<p><span data-t="p2">There are no bars or numbers on the screen. If something happens on board, the crew will tell you.</span></p></div></section>
+<section class="row"><img src="img/palms.jpg" alt="Palms on the shore" loading="lazy"><div>
+<h2><span data-t="h3">The shore</span></h2>
+<p><span data-t="p3">You can leave the ship and walk around. There are beaches, cliffs, forest and small rivers with rapids.</span></p></div></section>
+</main>
+<img src="img/shore.jpg" alt="Island seen from the sea" loading="lazy">
+<footer>
+<h2><span data-t="h5">What is ready</span></h2>
+<p><span data-t="p5">The technical side and the graphics are done. Now we are working on animation, the script and staging the scenes.</span></p>
+<h2><span data-t="h6">What it will run on</span></h2>
+<p><span data-t="p6">We are trying to make the game run on all kinds of computers, starting with a GTX 1080.</span></p>
+<h2><span data-t="h4">About us</span></h2>
+<p><span data-t="p4">There are only a few of us, and we make the game ourselves. Every picture on this site was taken in the game. We are keeping quiet about the story for now and will tell you more closer to release.</span></p>
+<nav id="links"></nav>
+</footer>
+<script>
+// Впишите адреса в кавычки. Пустые на сайте не показываются.
+const LINKS={
+ 'Steam':'',
+ 'Telegram':'',
+ 'YouTube':'',
+ 'VK':'',
+ 'Email':''   // mailto:почта@домен
+};
+for(const [n,u] of Object.entries(LINKS)) if(u){const a=document.createElement('a');a.href=u;a.textContent=n;links.append(a)}
+// Язык: название в списке, затем тексты в порядке KEYS.
+const KEYS=["lead", "h1", "p1", "h2", "p2", "h3", "p3", "h5", "p5", "h6", "p6", "h4", "p4"];
+const T={
+"en":["English", "We are making a game about 17th-century sailing ships. It is 70% done and will be out by the end of 2027. The whole game at once, with no early access and no demo.", "Weather", "Some days are dead calm, some bring a hurricane. If lightning strikes far away, you hear the thunder a few seconds later.", "The ship", "There are no bars or numbers on the screen. If something happens on board, the crew will tell you.", "The shore", "You can leave the ship and walk around. There are beaches, cliffs, forest and small rivers with rapids.", "What is ready", "The technical side and the graphics are done. Now we are working on animation, the script and staging the scenes.", "What it will run on", "We are trying to make the game run on all kinds of computers, starting with a GTX 1080.", "About us", "There are only a few of us, and we make the game ourselves. Every picture on this site was taken in the game. We are keeping quiet about the story for now and will tell you more closer to release."],
+"ru":["Русский", "Делаем игру про парусники XVII века. Проект готов на 70%, выйдет до конца 2027 года. Сразу целиком, без раннего доступа и демоверсий.", "Погода", "Бывает штиль, бывает ураган. Если молния ударила далеко, гром услышите через несколько секунд.", "Корабль", "Полосок и цифр на экране нет. Если на борту что-то случилось, вам об этом скажет команда.", "Берег", "С корабля можно сойти и гулять пешком. Там пляжи, скалы, лес и речки с порогами.", "Что уже есть", "Техническая часть и графика готовы. Сейчас занимаемся анимацией, сценарием и постановкой сцен.", "На чём пойдёт", "Стараемся, чтобы игра шла на самых разных компьютерах, начиная с GTX 1080.", "О нас", "Нас немного, игру делаем сами. Все картинки на сайте сняты прямо в ней. Про сюжет пока молчим, расскажем ближе к выходу."],
+"zh":["简体中文", "我们正在制作一款关于17世纪帆船的游戏。目前完成了70%，将在2027年底前发售。发售即完整版，不做抢先体验，也没有试玩版。", "天气", "有时风平浪静，有时飓风来袭。如果闪电落在远处，几秒后才能听到雷声。", "船", "屏幕上没有血条和数字。船上出了什么事，船员会告诉你。", "海岸", "你可以下船，在岸上步行。那里有沙滩、悬崖、森林和带急流的小河。", "目前进度", "技术部分和画面已经完成。现在我们在做动画、剧本和场景演出。", "运行配置", "我们努力让游戏能在各种电脑上运行，从GTX 1080起。", "关于我们", "我们人不多，游戏由我们自己制作。网站上的所有图片都直接截自游戏。剧情暂时保密，临近发售时再告诉大家。"],
+"es":["Español", "Estamos haciendo un juego sobre los veleros del siglo XVII. Está al 70 % y saldrá antes de que acabe 2027. Completo desde el primer día, sin acceso anticipado ni demo.", "El tiempo", "Hay días de calma y días de huracán. Si el rayo cae lejos, el trueno se oye unos segundos después.", "El barco", "En la pantalla no hay barras ni números. Si pasa algo a bordo, te lo dirá la tripulación.", "La costa", "Puedes bajar del barco y pasear a pie. Hay playas, acantilados, bosque y riachuelos con rápidos.", "Qué está listo", "La parte técnica y los gráficos están terminados. Ahora trabajamos en la animación, el guion y la puesta en escena.", "En qué funcionará", "Intentamos que el juego funcione en ordenadores muy distintos, a partir de una GTX 1080.", "Quiénes somos", "Somos pocos y hacemos el juego nosotros mismos. Todas las imágenes de esta página están sacadas del propio juego. De la historia no decimos nada por ahora, contaremos más cuando se acerque el lanzamiento."],
+"pt-BR":["Português (Brasil)", "Estamos fazendo um jogo sobre os veleiros do século XVII. Ele está 70% pronto e sai até o fim de 2027. Completo desde o primeiro dia, sem acesso antecipado e sem demo.", "O tempo", "Tem dia de calmaria e tem dia de furacão. Se o raio cai longe, você ouve o trovão alguns segundos depois.", "O navio", "Não há barras nem números na tela. Se algo acontecer a bordo, a tripulação avisa você.", "A costa", "Dá para descer do navio e andar a pé. Lá tem praias, penhascos, mata e riachos com corredeiras.", "O que já está pronto", "A parte técnica e os gráficos estão prontos. Agora estamos trabalhando na animação, no roteiro e na encenação das cenas.", "Onde vai rodar", "Queremos que o jogo rode em computadores bem diferentes, a partir de uma GTX 1080.", "Sobre nós", "Somos poucos e fazemos o jogo nós mesmos. Todas as imagens do site foram tiradas direto do jogo. Sobre a história ainda não falamos, contaremos mais perto do lançamento."],
+"de":["Deutsch", "Wir machen ein Spiel über Segelschiffe des 17. Jahrhunderts. Es ist zu 70 % fertig und erscheint bis Ende 2027. Gleich komplett, ohne Early Access und ohne Demo.", "Das Wetter", "Mal ist Flaute, mal kommt ein Hurrikan. Schlägt der Blitz weit weg ein, hört man den Donner erst ein paar Sekunden später.", "Das Schiff", "Auf dem Bildschirm gibt es keine Balken und keine Zahlen. Wenn an Bord etwas passiert, sagt es dir die Mannschaft.", "Die Küste", "Du kannst von Bord gehen und zu Fuß herumlaufen. Es gibt Strände, Klippen, Wald und kleine Flüsse mit Stromschnellen.", "Was schon fertig ist", "Technik und Grafik sind fertig. Jetzt arbeiten wir an Animationen, am Drehbuch und an der Inszenierung der Szenen.", "Worauf es läuft", "Wir geben uns Mühe, dass das Spiel auf ganz verschiedenen Rechnern läuft, ab einer GTX 1080.", "Über uns", "Wir sind nur wenige und machen das Spiel selbst. Alle Bilder auf dieser Seite stammen direkt aus dem Spiel. Zur Geschichte sagen wir noch nichts, mehr dazu kurz vor dem Erscheinen."],
+"fr":["Français", "Nous faisons un jeu sur les voiliers du XVIIe siècle. Il est prêt à 70 % et sortira avant la fin de 2027. Complet dès le premier jour, sans accès anticipé ni démo.", "La météo", "Il y a des jours de calme plat et des jours d’ouragan. Si la foudre tombe loin, on entend le tonnerre quelques secondes plus tard.", "Le navire", "Il n’y a ni jauges ni chiffres à l’écran. S’il se passe quelque chose à bord, l’équipage vous le dira.", "Le rivage", "On peut quitter le navire et se promener à pied. Il y a des plages, des falaises, de la forêt et des petites rivières avec des rapides.", "Ce qui est prêt", "La partie technique et les graphismes sont terminés. Nous travaillons maintenant sur les animations, le scénario et la mise en scène.", "Sur quoi il tournera", "Nous faisons notre possible pour que le jeu tourne sur des ordinateurs très différents, à partir d’une GTX 1080.", "Qui sommes-nous", "Nous sommes peu nombreux et nous faisons le jeu nous-mêmes. Toutes les images du site sont prises directement dans le jeu. Nous ne disons rien de l’histoire pour l’instant, nous en parlerons à l’approche de la sortie."],
+"ja":["日本語", "17世紀の帆船のゲームを作っています。完成度は70％で、2027年末までに発売します。早期アクセスや体験版はなく、最初から完成版です。", "天気", "凪の日もあれば、ハリケーンの日もあります。遠くに雷が落ちると、数秒遅れて雷鳴が聞こえます。", "船", "画面にゲージや数字はありません。船で何か起きたら、乗組員が教えてくれます。", "海岸", "船を降りて歩き回れます。砂浜、崖、森、急流のある小川があります。", "できているもの", "技術面とグラフィックは完成しています。今はアニメーション、脚本、シーンの演出に取り組んでいます。", "動作環境", "GTX 1080から、さまざまなパソコンで動くように努めています。", "私たちについて", "少人数で、自分たちの手でゲームを作っています。このサイトの画像はすべてゲーム内で撮影したものです。ストーリーはまだ秘密です。発売が近づいたらお話しします。"],
+"ko":["한국어", "17세기 범선을 다룬 게임을 만들고 있습니다. 현재 70% 완성되었고 2027년 말까지 출시합니다. 앞서 해보기나 체험판 없이 처음부터 완성된 게임으로 나옵니다.", "날씨", "바람 한 점 없는 날도 있고 허리케인이 오는 날도 있습니다. 번개가 멀리서 치면 천둥은 몇 초 뒤에 들립니다.", "배", "화면에 막대나 숫자가 없습니다. 배에 무슨 일이 생기면 선원들이 알려 줍니다.", "해안", "배에서 내려 걸어 다닐 수 있습니다. 해변, 절벽, 숲, 그리고 급류가 있는 작은 강이 있습니다.", "완성된 부분", "기술적인 부분과 그래픽은 완성되었습니다. 지금은 애니메이션, 시나리오, 장면 연출을 작업하고 있습니다.", "실행 사양", "GTX 1080부터 다양한 컴퓨터에서 게임이 돌아가도록 노력하고 있습니다.", "우리에 대해", "적은 인원이 직접 게임을 만들고 있습니다. 사이트의 모든 이미지는 게임 안에서 찍은 것입니다. 스토리는 아직 비밀이며 출시가 가까워지면 알려 드리겠습니다."],
+"pl":["Polski", "Robimy grę o żaglowcach z XVII wieku. Jest gotowa w 70% i ukaże się do końca 2027 roku. Od razu w całości, bez wczesnego dostępu i bez dema.", "Pogoda", "Bywa cisza na morzu, bywa huragan. Jeśli piorun uderzy daleko, grzmot usłyszysz po kilku sekundach.", "Statek", "Na ekranie nie ma pasków ani liczb. Jeśli coś się stanie na pokładzie, powie ci o tym załoga.", "Brzeg", "Można zejść ze statku i chodzić pieszo. Są tam plaże, skały, las i rzeczki z bystrzami.", "Co już jest", "Strona techniczna i grafika są gotowe. Teraz pracujemy nad animacją, scenariuszem i reżyserią scen.", "Na czym pójdzie", "Staramy się, żeby gra działała na bardzo różnych komputerach, począwszy od GTX 1080.", "O nas", "Jest nas niewielu i sami robimy tę grę. Wszystkie obrazki na stronie pochodzą prosto z gry. O fabule na razie milczymy, opowiemy bliżej premiery."],
+"tr":["Türkçe", "17. yüzyılın yelkenli gemileri hakkında bir oyun yapıyoruz. Oyunun %70’i hazır ve 2027’nin sonuna kadar çıkacak. Erken erişim ve demo olmadan, doğrudan tam sürüm olarak.", "Hava", "Bazen deniz çarşaf gibi, bazen kasırga var. Şimşek uzağa düşerse gök gürültüsünü birkaç saniye sonra duyarsınız.", "Gemi", "Ekranda çubuk ya da sayı yok. Gemide bir şey olursa bunu size mürettebat söyler.", "Kıyı", "Gemiden inip yürüyerek gezebilirsiniz. Kumsallar, kayalıklar, orman ve akıntılı dereler var.", "Neler hazır", "Teknik kısım ve grafikler hazır. Şimdi animasyon, senaryo ve sahnelerin kurgulanması üzerinde çalışıyoruz.", "Hangi bilgisayarlarda çalışacak", "Oyunun GTX 1080’den başlayarak çok farklı bilgisayarlarda çalışması için uğraşıyoruz.", "Hakkımızda", "Az kişiyiz ve oyunu kendimiz yapıyoruz. Sitedeki bütün görüntüler doğrudan oyundan alındı. Hikâye hakkında şimdilik konuşmuyoruz, çıkışa yakın anlatacağız."],
+"it":["Italiano", "Stiamo facendo un gioco sui velieri del XVII secolo. È pronto al 70% e uscirà entro la fine del 2027. Subito completo, senza accesso anticipato e senza demo.", "Il tempo", "A volte c’è bonaccia, a volte un uragano. Se il fulmine cade lontano, il tuono si sente qualche secondo dopo.", "La nave", "Sullo schermo non ci sono barre né numeri. Se a bordo succede qualcosa, te lo dice l’equipaggio.", "La costa", "Si può scendere dalla nave e girare a piedi. Ci sono spiagge, scogliere, bosco e piccoli fiumi con le rapide.", "Che cosa è pronto", "La parte tecnica e la grafica sono pronte. Ora lavoriamo alle animazioni, alla sceneggiatura e alla messa in scena.", "Su cosa girerà", "Cerchiamo di far girare il gioco su computer molto diversi, a partire da una GTX 1080.", "Chi siamo", "Siamo in pochi e facciamo il gioco da soli. Tutte le immagini del sito sono prese direttamente dal gioco. Della storia per ora non parliamo, racconteremo di più verso l’uscita."]
+};
+const pick=document.querySelector('.lang');
+for(const k in T) pick.add(new Option(T[k][0],k));
+const find=c=>c&&Object.keys(T).find(k=>k.split('-')[0]==c.toLowerCase().split('-')[0]);
+function show(k){
+ document.documentElement.lang=pick.value=k;
+ KEYS.forEach((n,i)=>document.querySelector(`[data-t=${n}]`).textContent=T[k][i+1]);
+ document.querySelector('meta[name=description]').content=T[k][1];
+}
+show(find(new URLSearchParams(location.search).get('lang'))||navigator.languages.map(find).find(Boolean)||'en');
+pick.onchange=()=>{show(pick.value);history.replaceState(null,'','?lang='+pick.value)};
+</script>
+</body>
+</html>
