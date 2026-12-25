@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Storm 1655: Take part in the project</title>
+<meta name="description" content="We are making Storm 1655 with our own money and will bring it to release in any case. Investment is needed for the story: animation, cutscenes and voice acting. It will let us tell the story the way we intended.">
+<meta property="og:title" content="Storm 1655">
+<meta property="og:description" content="We are making Storm 1655 with our own money and will bring it to release in any case. Investment is needed for the story: animation, cutscenes and voice acting. It will let us tell the story the way we intended.">
+<meta property="og:image" content="https://storm-of-history.pages.dev/img/share.jpg">
+<style>
+@font-face{font-family:Fell;src:url(IMFeDPsc28P.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#d3dad9;color:#10191b;font:19px/1.5 "Palatino Linotype",Palatino,"Book Antiqua",serif}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+a:focus-visible{outline:2px solid #10191b;outline-offset:3px}
+.top{height:clamp(240px,32.3vw,720px);object-fit:cover}
+.page{max-width:1500px;margin:0 auto;padding:0 3vw}
+h1{font:400 clamp(58px,15.5vw,236px)/1 Fell,Georgia,serif;margin:.12em 0 .1em -.03em;white-space:nowrap}
+.intro{display:grid;grid-template-columns:7fr 4fr;gap:24px 7vw;align-items:start;margin-bottom:64px}
+.intro p{margin:0;font-size:clamp(21px,2vw,29px);line-height:1.38}
+.lang{font-size:16px;line-height:1.75}
+.lang a{margin-right:14px;white-space:nowrap}
+.lang a[aria-current]{text-decoration:none;font-weight:bold}
+figure{margin:0 0 52px}
+figcaption{padding-top:10px;max-width:62ch}
+figcaption p{margin:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px 7vw;max-width:none}
+.pair{display:grid;grid-template-columns:5fr 8fr;gap:3vw;align-items:start}
+.pair figure:first-child img{aspect-ratio:1/1;object-fit:cover;object-position:62% 50%}
+.notes{border-top:1px solid #10191b;padding:22px 0 70px;columns:2;column-gap:7vw}
+.notes p{margin:0 0 18px;break-inside:avoid}
+b:not(:lang(zh)):not(:lang(ja)):after{content:"."}
+b:after{content:"。"}
+#links{display:flex;flex-wrap:wrap;gap:8px 24px}
+:lang(ko){word-break:keep-all}
+@media(max-width:760px){body{font-size:18px}.page{padding:0 18px}.top{object-position:48% 50%}.intro,.pair,.two{grid-template-columns:1fr}.intro{margin-bottom:40px}.pair{gap:0}figure{margin-bottom:36px}.notes{columns:1}}
+.tabs{display:flex;flex-wrap:wrap;gap:6px 28px;padding-top:18px;font-size:17px}
+.tabs [aria-current]{text-decoration:none;font-weight:bold}
+.page h1{font:400 clamp(34px,5vw,64px)/1.15 Fell,Georgia,serif;letter-spacing:0;margin:.5em 0}.notes{columns:1;max-width:46em}.contacts{padding-top:10px}.small{font-size:16px}
+</style>
+</head>
+<body>
+<div class="page">
+<nav class="tabs"><a href="index.html">Storm 1655</a><a href="invest.html" aria-current="page" data-t="join">Take part in the project</a></nav>
+<h1 data-t="join">Take part in the project</h1>
+<div class="intro"><p><span data-t="lead">We are making Storm 1655 with our own money and will bring it to release in any case. Investment is needed for the story: animation, cutscenes and voice acting. It will let us tell the story the way we intended.</span></p><nav class="lang" aria-label="Language"></nav></div>
+<div class="notes">
+<p><b data-t="h1">Terms</b> <span data-t="p1">The investor receives a share of the game’s revenue. The investment is returned first, then a percentage of sales is paid over an agreed period. Work and payments are split into stages. The share, the dates and the reporting are fixed in the contract, and we discuss the terms in person.</span></p>
+<p><b data-t="h2">Contract</b> <span data-t="p2">We are an operating company with a legal address and a bank account. The contract is signed with the company, and we provide its details when the contract is being prepared.</span></p>
+<p><b data-t="h3">Meeting</b> <span data-t="p3">We will run the game in front of you, show what is ready and what is still in progress, and talk about the story and the scale of the project. A non-disclosure agreement is signed before the showing.</span></p>
+<p class="contacts"><span data-t="mail">Email</span>: <a href="mailto:Storm_of_history@proton.me">Storm_of_history@proton.me</a><br>Telegram: <a href="https://t.me/Morozny_ded">@Morozny_ded</a></p>
+<p class="small"><span data-t="note">This page is not a public offer.</span></p>
+</div>
+<nav id="links"></nav>
+</div>
+<script>
+// Впишите адреса в кавычки. Пустые на сайте не показываются.
+const LINKS={
+ 'Steam':'',
+ 'Telegram':'',
+ 'YouTube':'',
+ 'VK':'',
+ 'Email':''   // mailto:почта@домен
+};
+for(const [n,u] of Object.entries(LINKS)) if(u){const a=document.createElement('a');a.href=u;a.textContent=n;links.append(a)}
+// Язык: название в списке, затем тексты в порядке KEYS.
+const KEYS=["lead", "join", "h1", "p1", "h2", "p2", "h3", "p3", "mail", "note"];
+const T={
+  "en":["English", "We are making Storm 1655 with our own money and will bring it to release in any case. Investment is needed for the story: animation, cutscenes and voice acting. It will let us tell the story the way we intended.", "Take part in the project", "Terms", "The investor receives a share of the game’s revenue. The investment is returned first, then a percentage of sales is paid over an agreed period. Work and payments are split into stages. The share, the dates and the reporting are fixed in the contract, and we discuss the terms in person.", "Contract", "We are an operating company with a legal address and a bank account. The contract is signed with the company, and we provide its details when the contract is being prepared.", "Meeting", "We will run the game in front of you, show what is ready and what is still in progress, and talk about the story and the scale of the project. A non-disclosure agreement is signed before the showing.", "Email", "This page is not a public offer."],
+  "ru":["Русский", "Storm 1655 мы делаем на свои деньги и доведём до выхода в любом случае. Инвестиции нужны для сюжетной части: на анимацию, катсцены и озвучку. С ними история получится такой, какой мы её задумали.", "Участие в проекте", "Условия", "Инвестор получает долю от выручки игры. Сначала возвращаются вложения, затем в течение оговорённого срока выплачивается процент с продаж. Работа и оплата делятся на этапы. Доля, сроки и отчётность закрепляются в договоре, условия обсуждаем лично.", "Договор", "Мы действующая компания с юридическим адресом и банковским счётом. Договор заключаем от неё, реквизиты передаём при его подготовке.", "Встреча", "Запустим игру при вас, покажем, что готово и что в работе, расскажем о сюжете и масштабе проекта. Перед показом подписываем соглашение о неразглашении.", "Почта", "Эта страница не является публичной офертой."],
+  "zh":["简体中文", "《Storm 1655》由我们自筹资金制作，无论如何都会完成并发售。投资将用于剧情部分：动画、过场动画和配音。有了投资，故事就能按我们的设想呈现。", "参与项目", "条件", "投资方获得游戏收入的分成。先返还投资本金，然后在约定期限内按销售额的一定比例支付。工作和付款分阶段进行。分成比例、期限和报告方式写入合同，具体条件当面商谈。", "合同", "我们是一家正常经营的公司，有法定地址和银行账户。合同由公司签订，公司信息在准备合同时提供。", "会面", "我们会当面运行游戏，展示已完成和仍在制作的内容，并介绍剧情和项目规模。展示前需签署保密协议。", "邮箱", "本页面不构成公开要约。"],
+  "es":["Español", "Hacemos Storm 1655 con nuestro propio dinero y lo llevaremos hasta el lanzamiento en cualquier caso. La inversión es para la historia: animación, cinemáticas y doblaje. Con ella podremos contarla tal como la concebimos.", "Participar en el proyecto", "Condiciones", "El inversor recibe una parte de los ingresos del juego. Primero se devuelve la inversión y después se paga un porcentaje de las ventas durante un plazo acordado. El trabajo y los pagos se dividen en etapas. La participación, los plazos y los informes se fijan en el contrato, y las condiciones se hablan en persona.", "Contrato", "Somos una empresa en activo, con domicilio legal y cuenta bancaria. El contrato se firma con la empresa y sus datos se facilitan al prepararlo.", "Reunión", "Ejecutaremos el juego delante de usted, le enseñaremos lo que está listo y lo que sigue en desarrollo, y le hablaremos de la historia y de la escala del proyecto. Antes se firma un acuerdo de confidencialidad.", "Correo", "Esta página no constituye una oferta pública."],
+  "pt-BR":["Português (Brasil)", "Fazemos Storm 1655 com nosso próprio dinheiro e vamos levá-lo até o lançamento de qualquer forma. O investimento é para a história: animação, cutscenes e dublagem. Com ele, poderemos contá-la como a imaginamos.", "Participar do projeto", "Condições", "O investidor recebe uma parte da receita do jogo. Primeiro o investimento é devolvido, depois é paga uma porcentagem das vendas por um prazo combinado. O trabalho e os pagamentos são divididos em etapas. A participação, os prazos e os relatórios ficam definidos em contrato, e as condições são discutidas pessoalmente.", "Contrato", "Somos uma empresa em atividade, com endereço legal e conta bancária. O contrato é assinado com a empresa, e os dados dela são fornecidos durante a preparação.", "Reunião", "Vamos rodar o jogo na sua frente, mostrar o que está pronto e o que ainda está em andamento, e falar sobre a história e a escala do projeto. Antes da apresentação, é assinado um acordo de confidencialidade.", "E-mail", "Esta página não constitui uma oferta pública."],
+  "de":["Deutsch", "Wir entwickeln Storm 1655 mit eigenem Geld und bringen das Spiel in jedem Fall heraus. Investitionen brauchen wir für die Geschichte: für Animation, Zwischensequenzen und Sprachaufnahmen. Damit können wir sie so erzählen, wie wir sie geplant haben.", "Am Projekt beteiligen", "Bedingungen", "Der Investor erhält einen Anteil an den Einnahmen des Spiels. Zuerst wird die Investition zurückgezahlt, danach über einen vereinbarten Zeitraum ein Prozentsatz der Verkäufe. Arbeit und Zahlungen sind in Etappen aufgeteilt. Anteil, Fristen und Berichte werden im Vertrag festgelegt, die Bedingungen besprechen wir persönlich.", "Vertrag", "Wir sind ein aktives Unternehmen mit Geschäftsadresse und Bankkonto. Der Vertrag wird mit dem Unternehmen geschlossen, die Firmendaten erhalten Sie bei der Vorbereitung.", "Treffen", "Wir starten das Spiel vor Ihren Augen, zeigen, was fertig ist und woran wir noch arbeiten, und sprechen über die Geschichte und den Umfang des Projekts. Vorher wird eine Geheimhaltungsvereinbarung unterschrieben.", "E-Mail", "Diese Seite ist kein öffentliches Angebot."],
+  "fr":["Français", "Nous faisons Storm 1655 avec notre propre argent et nous le mènerons jusqu’à sa sortie dans tous les cas. L’investissement est destiné à l’histoire : animation, cinématiques et doublage. Il nous permettra de la raconter telle que nous l’avons imaginée.", "Participer au projet", "Conditions", "L’investisseur reçoit une part des revenus du jeu. L’investissement est d’abord remboursé, puis un pourcentage des ventes est versé pendant une durée convenue. Le travail et les paiements sont répartis en étapes. La part, les délais et les comptes rendus sont fixés dans le contrat, et nous discutons des conditions en personne.", "Contrat", "Nous sommes une société en activité, avec une adresse légale et un compte bancaire. Le contrat est signé avec la société, dont les coordonnées sont transmises lors de sa préparation.", "Rencontre", "Nous lancerons le jeu devant vous, nous montrerons ce qui est prêt et ce qui est encore en cours, et nous parlerons de l’histoire et de l’ampleur du projet. Un accord de confidentialité est signé avant la présentation.", "E-mail", "Cette page ne constitue pas une offre publique."],
+  "ja":["日本語", "Storm 1655は自己資金で制作しており、どのような場合でも発売まで完成させます。出資はストーリー部分、つまりアニメーション、カットシーン、音声収録に使います。出資があれば、物語を構想どおりに仕上げられます。", "プロジェクトへの参加", "条件", "出資者はゲームの収益の一部を受け取ります。まず出資額を返済し、その後、合意した期間にわたり売上の一定割合を支払います。作業と支払いは段階に分けます。割合、期間、報告方法は契約書に明記し、条件は直接お会いして話し合います。", "契約", "私たちは法的な所在地と銀行口座を持つ、事業中の会社です。契約は会社として結び、会社情報は契約の準備時にお渡しします。", "面談", "目の前でゲームを動かし、完成した部分と制作中の部分をお見せして、物語とプロジェクトの規模をご説明します。その前に秘密保持契約を結びます。", "メール", "このページは公募を目的とするものではありません。"],
+  "ko":["한국어", "Storm 1655는 자체 자금으로 만들고 있으며, 어떤 경우에도 출시까지 완성합니다. 투자금은 스토리 부분인 애니메이션, 컷신, 음성 녹음에 사용됩니다. 투자가 있으면 이야기를 구상한 대로 완성할 수 있습니다.", "프로젝트 참여", "조건", "투자자는 게임 수익의 일부를 받습니다. 먼저 투자금을 돌려드리고, 이후 합의한 기간 동안 판매액의 일정 비율을 지급합니다. 작업과 지급은 단계별로 나눕니다. 지분율, 기간, 보고 방식은 계약서에 명시하며 조건은 직접 만나 논의합니다.", "계약", "저희는 법적 주소와 은행 계좌를 갖춘 운영 중인 회사입니다. 계약은 회사 명의로 체결하며, 회사 정보는 계약을 준비할 때 제공합니다.", "만남", "눈앞에서 게임을 실행해 완성된 부분과 작업 중인 부분을 보여 드리고, 이야기와 프로젝트의 규모를 설명해 드립니다. 그 전에 비밀유지계약을 체결합니다.", "이메일", "이 페이지는 공개 청약이 아닙니다."],
+  "pl":["Polski", "Robimy Storm 1655 za własne pieniądze i w każdym wypadku doprowadzimy grę do premiery. Inwestycja jest potrzebna na fabułę: animację, przerywniki filmowe i nagrania głosowe. Dzięki niej opowiemy tę historię tak, jak ją zaplanowaliśmy.", "Udział w projekcie", "Warunki", "Inwestor otrzymuje udział w przychodach z gry. Najpierw zwracany jest wkład, a potem przez uzgodniony okres wypłacany jest procent od sprzedaży. Praca i płatności są podzielone na etapy. Udział, terminy i raportowanie zapisujemy w umowie, a warunki omawiamy osobiście.", "Umowa", "Jesteśmy działającą firmą z adresem prawnym i kontem bankowym. Umowę zawiera firma, a jej dane przekazujemy podczas przygotowywania umowy.", "Spotkanie", "Uruchomimy grę na miejscu, pokażemy, co jest gotowe, a co jeszcze w toku, i opowiemy o fabule oraz skali projektu. Przed pokazem podpisujemy umowę o poufności.", "E-mail", "Ta strona nie stanowi oferty publicznej."],
+  "tr":["Türkçe", "Storm 1655’i kendi paramızla yapıyoruz ve her durumda çıkışa ulaştıracağız. Yatırım hikâye için gerekli: animasyon, ara sahneler ve seslendirme. Bu sayede hikâyeyi tasarladığımız gibi anlatabileceğiz.", "Projeye katılım", "Koşullar", "Yatırımcı oyunun gelirinden pay alır. Önce yatırım geri ödenir, ardından anlaşılan süre boyunca satışlardan bir yüzde ödenir. İş ve ödemeler aşamalara bölünür. Pay, süreler ve raporlama sözleşmede belirlenir, koşulları yüz yüze görüşürüz.", "Sözleşme", "Yasal adresi ve banka hesabı olan, faaliyette bir şirketiz. Sözleşme şirketle imzalanır, şirket bilgileri sözleşme hazırlanırken verilir.", "Görüşme", "Oyunu sizin önünüzde çalıştırır, hazır olanları ve üzerinde çalıştıklarımızı gösterir, hikâyeyi ve projenin ölçeğini anlatırız. Gösterimden önce gizlilik sözleşmesi imzalanır.", "E-posta", "Bu sayfa halka açık bir teklif değildir."],
+  "it":["Italiano", "Realizziamo Storm 1655 con i nostri soldi e lo porteremo all’uscita in ogni caso. L’investimento serve per la storia: animazione, filmati e doppiaggio. Ci permetterà di raccontarla come l’abbiamo pensata.", "Partecipare al progetto", "Condizioni", "L’investitore riceve una quota dei ricavi del gioco. Prima viene restituito l’investimento, poi per un periodo concordato viene versata una percentuale sulle vendite. Il lavoro e i pagamenti sono divisi in fasi. Quota, tempi e rendicontazione sono fissati nel contratto, e le condizioni si discutono di persona.", "Contratto", "Siamo una società in attività, con sede legale e conto bancario. Il contratto si firma con la società, i cui dati vengono forniti durante la preparazione.", "Incontro", "Avvieremo il gioco davanti a voi, mostreremo che cosa è pronto e che cosa è ancora in lavorazione, e parleremo della storia e delle dimensioni del progetto. Prima si firma un accordo di riservatezza.", "Email", "Questa pagina non costituisce un’offerta pubblica."]
+};
+const pick=document.querySelector('.lang');
+for(const k in T){const a=document.createElement('a');a.href='?lang='+k;a.lang=k;a.textContent=T[k][0];a.onclick=e=>{e.preventDefault();show(k);history.replaceState(null,'','?lang='+k)};pick.append(a,' ')}
+const find=c=>c&&Object.keys(T).find(k=>k.split('-')[0]===c.toLowerCase().split('-')[0]);
+function show(k){
+ document.documentElement.lang=k;document.querySelectorAll('.tabs a').forEach(a=>a.search='?lang='+k);
+ KEYS.forEach((n,i)=>document.querySelectorAll(`[data-t=${n}]`).forEach(e=>e.textContent=T[k][i+1]));
+ document.querySelector('meta[name=description]').content=T[k][1];
+ for(const a of pick.children) a.lang===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');
+}
+show(find(new URLSearchParams(location.search).get('lang'))||navigator.languages.map(find).find(Boolean)||'en');
+</script>
+</body>
+</html>
