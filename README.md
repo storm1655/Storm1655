@@ -4,6 +4,8 @@
 
 **https://storm-of-history.pages.dev/**
 
+[YouTube](https://www.youtube.com/channel/UC9vJCG4yDoJMUdL4K2sbwfQ)
+
 ## English
 
 A PC game about 17th-century sailing ships. Out by the end of 2027, with no early access and no demo.
